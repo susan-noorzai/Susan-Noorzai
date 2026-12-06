@@ -1,139 +1,140 @@
 # Hi, I'm Susan Noorzai 👋
 
-### Full-Stack Software Engineer | Web & Mobile Application Development
+### Full-Stack Software Developer | Web & Mobile Development
 
-I'm a Computer Science graduate with an M.S. from **Indiana University Bloomington (May 2026)**, passionate about building reliable, scalable, and user-friendly software applications.
+I'm a Computer Science graduate from **Indiana University Bloomington (M.S., May 2026)** with a strong interest in building software and solving real-world problems through technology.
 
-I enjoy working across the software development stack, from designing responsive user interfaces and developing backend services to managing databases and exploring systems programming and network technologies.
+I enjoy learning how things work behind the scenes, building applications, working with databases, and exploring different areas of software engineering. Over the years, I've worked on projects involving web development, mobile applications, backend systems, networking, and cybersecurity.
 
-- 🎓 **Education:** M.S. in Computer Science — Indiana University Bloomington
-- 💻 **Focus:** Full-Stack Software Engineering, Backend Development, and Application Development
-- 🌱 **Currently:** Continuously learning and exploring modern software technologies
+I'm always curious about new technologies and enjoy taking on projects that help me learn something new.
+
+- 🎓 **Education:** M.S. in Computer Science, Indiana University Bloomington
+- 💻 **Interests:** Full-Stack Development, Backend Engineering, and Software Development
+- 🌱 **Currently:** Learning, building projects, and improving my software engineering skills
 - 📍 **Location:** Chicago, Illinois | Open to Relocation
 - 🇺🇸 **Work Authorization:** Authorized to work in the U.S. without sponsorship
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Technologies I Work With
 
-**Programming Languages**
+Here are some of the languages, frameworks, and tools I've worked with:
 
-Java · Python · JavaScript · TypeScript · C · C++ · SQL
+**Languages**
+ 
+Java, Python, JavaScript, TypeScript, C, C++, SQL
 
 **Frontend Development**
 
-React.js · React Native · Vue.js · Next.js · HTML5 · CSS3
+React.js, React Native, Vue.js, Next.js, HTML, CSS
 
 **Backend Development**
 
-Spring Boot · Spring MVC · Node.js · Express.js · Flask · Django · FastAPI
+Spring Boot, Spring MVC, Node.js, Express.js, Flask, Django, FastAPI
 
 **Mobile Development**
 
-Swift · UIKit · iOS SDK · Xcode · Android Studio · Gradle
+Swift, UIKit, iOS SDK, Xcode, Android Studio, Gradle
 
 **Databases**
 
-PostgreSQL · MySQL · MongoDB · SQLite · Firebase · Redis
+PostgreSQL, MySQL, MongoDB, SQLite, Firebase, Redis
 
 **Cloud & DevOps**
 
-AWS · Docker · Docker Compose · GitHub Actions · Linux 
+AWS, Docker, Docker Compose, GitHub Actions, Jenkins, Linux, Nginx, CI/CD
 
-**Development Tools & APIs**
+**Tools & APIs**
 
-Git · GitHub · Swagger/OpenAPI · REST APIs · VS Code 
+Git, GitHub, Postman, Swagger/OpenAPI, REST APIs, VS Code, IntelliJ IDEA
 
 ---
 
-## 💻 Featured Projects
+## 💻 Some Projects I've Worked On
 
-I enjoy building applications and exploring different areas of software engineering, including full-stack development, mobile applications, database management, systems programming, networking, and cybersecurity.
+I enjoy working on different kinds of projects because each one gives me an opportunity to learn something new. Here are a few projects I've worked on.
 
 ### 🌐 Web Applications
 
-#### 1. Room Reservation Application
+**1. Room Reservation Application**
 
-A Java and Spring Boot application designed to manage rooms and reservation workflows.
+A Java and Spring Boot application for managing rooms and reservations.
 
-- Developed room management and reservation functionality.
-- Implemented reservation validation and overlap handling.
-- Organized application logic using service modules.
-- Built a server-rendered user interface using Thymeleaf.
+- Built functionality for managing rooms and creating reservations.
+- Worked on reservation validation and preventing overlapping bookings.
+- Organized application logic into service modules.
+- Created the user interface using Thymeleaf.
 
 **Technologies:** Java 17, Spring Boot 3, Maven, H2 Database, Thymeleaf, HTML, CSS, JavaScript.
 
-🔗 [View Repository](https://github.com/susan-noorzai/Room-Reservation-Application)
+🔗 [View Project on GitHub](https://github.com/susan-noorzai/Room-Reservation-Application)
 
-#### 2. Note & Reminder Application
+**2. Note & Reminder Application**
 
-A Java web application for organizing personal notes and reminders.
+A Java web application that helps users organize personal notes and reminders.
 
-- Developed personal note and reminder management functionality.
-- Implemented user authentication and notification features.
-- Used Spring MVC architecture to structure application components.
-- Built a user interface for managing personal information and reminders.
+- Developed features for creating and managing notes and reminders.
+- Worked on user authentication and notifications.
+- Used Spring MVC to organize the application.
+- Built the interface using HTML, CSS, and JavaScript.
 
 **Technologies:** Java, Spring Boot, Spring MVC, Maven, HTML, CSS, JavaScript.
 
-🔗 [View Repository](https://github.com/susan-noorzai/Note-And-Reminder-Application)
+🔗 [View Project on GitHub](https://github.com/susan-noorzai/Note-And-Reminder-Application)
 
 ### 📱 Mobile Applications
 
-#### 3. SmartReceiptApp — iOS Application
+**3. SmartReceiptApp**
 
-An iOS application focused on organizing and managing receipt information.
+An iOS application concept for organizing and managing receipts.
 
-- Designed receipt scanning and review interfaces.
-- Organized receipt details, including vendor, date, amount, and category.
-- Developed native iOS application interfaces.
-- Explored mobile application workflows using UIKit.
+- Designed interfaces for scanning and reviewing receipts.
+- Organized receipt information such as vendor, date, amount, and category.
+- Worked with native iOS development tools and UIKit.
 
 **Technologies:** Swift, UIKit, iOS SDK, Xcode, Storyboards.
 
-🔗 [View Repository](https://github.com/susan-noorzai/Smart-Reciept-Application)
+🔗 [View Project on GitHub](https://github.com/susan-noorzai/Smart-Reciept-Application)
 
-### 🗄️ Database & Data Projects
+### 🗄️ Database Projects
 
-#### 4. Healthcare Database Analysis
+**4. Healthcare Database Analysis**
 
-A MySQL database project focused on relational database design, healthcare information management, and SQL-based data analysis.
+A database project focused on working with healthcare-related information using MySQL.
 
-- Explored healthcare-related relational data.
-- Developed SQL queries for provider specialties and new-patient availability.
-- Analyzed hospital and healthcare provider records.
-- Worked with relational database structures and SQL queries.
+- Worked with relational database design.
+- Wrote SQL queries to explore provider specialties and new-patient availability.
+- Analyzed hospital and healthcare provider information.
 
 **Technologies:** MySQL, SQL, MySQL Workbench, MAMP.
 
-🔗 [View Repository](https://github.com/susan-noorzai/HealthCare-Database-Analysis)
+🔗 [View Project on GitHub](https://github.com/susan-noorzai/HealthCare-Database-Analysis)
 
 ### ⚙️ Systems Programming & Networking
 
-#### 5. Network Protocols in C
+**5. Network Protocols in C**
 
-A collection of systems programming projects exploring network communication and protocol implementation.
+A collection of projects exploring how computers communicate over networks.
 
 - Implemented HTTP clients and servers.
 - Explored SMTP and DNS protocols.
-- Worked with socket programming and TCP/IP networking.
+- Worked with socket programming and TCP/IP.
 - Explored reliable UDP data transfer.
-- Practiced low-level network communication using C.
 
 **Technologies:** C, POSIX Sockets, TCP/IP, UDP, HTTP/1.1, SMTP, DNS, SCons.
 
-🔗 [View Repository](https://github.com/susan-noorzai/Network-Protocols-In-C)
+🔗 [View Project on GitHub](https://github.com/susan-noorzai/Network-Protocols-In-C)
 
 ### 🔐 Cybersecurity
 
-#### 6. Cybersecurity Projects & Hands-On Labs
+**6. Cybersecurity Projects & Hands-On Labs**
 
-A portfolio of practical cybersecurity exercises and educational labs covering Linux administration, cryptography, network security, and system integrity.
+A collection of hands-on cybersecurity exercises covering Linux, network security, cryptography, and system monitoring.
 
-- Explored Linux system administration and security.
-- Practiced network monitoring and firewall configuration.
-- Worked with intrusion detection and system integrity monitoring.
-- Gained hands-on experience with cybersecurity tools and technologies.
+- Worked with Linux system administration and security.
+- Explored network monitoring and firewall configuration.
+- Practiced intrusion detection and system integrity monitoring.
+- Used different tools to explore practical security concepts.
 
 **Technologies & Tools:** Linux, SSH, Apache, MySQL, PHP, OpenPGP, Tripwire, Snort, tshark.
 
@@ -143,34 +144,40 @@ A portfolio of practical cybersecurity exercises and educational labs covering L
 
 ## 🏆 Leadership, Awards & Recognition
 
-Beyond software engineering, I have been fortunate to contribute to technology, education, and leadership initiatives internationally.
+Outside of software development, I've also had opportunities to be involved in technology, education, and leadership initiatives.
 
-- 🎓 **Indiana University Graduate & Professional Student Government:** Elected Computer Science Representative (2025–2026).
-- 🤖 **Afghan Girls National Robotics Team:** International team member (2017–2023).
-- 🌍 **Robotex Festival, Estonia:** Contributed to a solar-powered agricultural robot that won the Entrepreneur Challenge.
-- 🏆 **Forbes 30 Under 30 Asia (2023):** Recognized for contributions and achievements.
-- 🌟 **UN Education Cannot Wait Global Champion (2024):** Recognized as a global champion.
-- 🎬 **Rule Breakers (2025):** Featured in a documentary about the Afghan Girls National Robotics Team.
+Some experiences I'm especially proud of:
+
+- 🎓 Elected Computer Science Representative to Indiana University's Graduate & Professional Student Government (2025–2026).
+- 🤖 Member of the Afghan Girls National Robotics Team (2017–2023).
+- 🌍 Contributed to a solar-powered agricultural robot that won the Entrepreneur Challenge at the Robotex Festival in Estonia.
+- 🏆 Recognized in **Forbes 30 Under 30 Asia (2023)**.
+- 🌟 Recognized as a **UN Education Cannot Wait Global Champion (2024)**.
+- 🎬 Featured in *Rule Breakers* (2025), a documentary about the Afghan Girls National Robotics Team.
+
+These experiences have shaped the way I approach learning, teamwork, problem-solving, and technology.
 
 ---
 
-## 🎯 Areas of Interest
+## 💡 What I'm Interested In
 
-- Full-Stack Software Engineering
-- Backend Development & API Design
-- Web and Mobile Application Development
-- Database Design & Management
-- Distributed Systems & Networking
-- Cloud Computing & DevOps
+There are many areas of technology I enjoy exploring, including:
+
+- Full-Stack Software Development
+- Backend Development and API Design
+- Web and Mobile Applications
+- Database Design and Management
+- Distributed Systems and Networking
+- Cloud Computing and DevOps
 - Software Architecture
 - Systems Programming
-- Cybersecurity & Network Security
+- Cybersecurity and Network Security
 
 ---
 
 ## 🤝 Let's Connect!
 
-I'm always interested in connecting with software engineers, developers, and technology professionals, sharing ideas, and exploring opportunities to build impactful software.
+I'm always happy to connect with other developers, learn from their experiences, share ideas, and explore opportunities to work on interesting projects.
 
 - 💼 **LinkedIn:** [linkedin.com/in/susan-noorzai](https://www.linkedin.com/in/susan-noorzai/)
 - 📧 **Email:** [susannoorzai2015@gmail.com](mailto:susannoorzai2015@gmail.com)
@@ -178,6 +185,6 @@ I'm always interested in connecting with software engineers, developers, and tec
 
 ---
 
-⭐ Thanks for visiting my GitHub profile!
+⭐ Thanks for stopping by my profile!
 
-*Always learning, building, and exploring new possibilities through technology.*
+*Always learning, building, and curious about what's next.*
