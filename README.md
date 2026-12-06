@@ -13,19 +13,19 @@ I enjoy working across the software development stack, from designing responsive
 - 🇺🇸 **Work Authorization:** Authorized to work in the U.S. without sponsorship
 
 ---
-## 🛠️ Technical Skills
+##  Technical Skills
 
 **Programming Languages:**  
 Java, Python, JavaScript, TypeScript, C, C++, SQL
 
 **Frontend Development:**  
-React.js, React Native, Vue.js, Next.js, HTML5, CSS3
+React.js, React Native, Vue.js, Next.js
 
 **Backend Development:**  
 Spring Boot, Node.js, Express.js, Flask, Django, FastAPI
 
 **Mobile Development:**  
-Swift, UIKit, Xcode, Android Studio
+Swift, UIKit, Xcode, Android Studio, Gradle
 
 **Databases:**  
 PostgreSQL, MySQL, MongoDB, SQLite, Firebase, Redis
@@ -36,11 +36,14 @@ AWS, Docker, Docker Compose, Git, GitHub Actions, Jenkins, Linux, Nginx
 **APIs & Tools:**  
 REST APIs, Postman, Swagger/OpenAPI, Git, GitHub, VS Code, IntelliJ IDEA
 
-## 🚀 Featured Projects
+**DevOps & Infrastructure:**
+Docker, Docker Compose, Git, GitHub, Linux, CI/CD
+
+##  Featured Projects
 
 I enjoy building applications and exploring different areas of software engineering, including full-stack development, mobile applications, database management, systems programming, and cybersecurity.
 
-### 🌐 Web Applications
+###  Web Applications
 
 **1. Room Reservation Application**
 
@@ -80,7 +83,7 @@ An iOS application concept focused on organizing and managing receipt informatio
 
 🔗 [View Repository](https://github.com/susan-noorzai/Smart-Reciept-Application)
 
-### 🗄️ Database & Data Projects
+###  Database & Data Projects
 
 **4. Healthcare Database Analysis**
 
@@ -94,7 +97,7 @@ A MySQL database project focused on relational database design, healthcare infor
 
 🔗 [View Repository](https://github.com/susan-noorzai/HealthCare-Database-Analysis)
 
-### 🌐 Systems Programming & Networking
+###  Systems Programming & Networking
 
 **5. Network Protocols in C**
 
@@ -109,7 +112,7 @@ A collection of systems programming projects exploring network communication and
 
 🔗 [View Repository](https://github.com/susan-noorzai/Network-Protocols-In-C)
 
-### 🔐 Cybersecurity
+###  Cybersecurity
 
 **6. Cybersecurity Projects & Hands-On Labs**
 
