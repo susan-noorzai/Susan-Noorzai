@@ -16,33 +16,23 @@ I enjoy working across the software development stack, from designing responsive
 
 ## 🛠️ Technical Skills
 
-**Languages**
+**Languages:** Python, C, C++, JavaScript, TypeScript, Java, SQL, HTML5, CSS3
 
-Java · JavaScript · TypeScript · Python · C · C++ · Go · PHP · Swift · SQL
+**Frontend:** React.js, React Native, Vue.js, Next.js, jQuery, Redux, Bootstrap
 
-**Frontend & Mobile Development**
+**Backend:** Node.js, Express.js, Flask, Django, FastAPI, Sequelize ORM, Mongoose ODM
 
-React.js · Next.js · Vue.js · Nuxt.js · Flutter · HTML · CSS · UIKit · Swift
+**Mobile Development:** Xcode, React Native, Android Studio, Gradle, APK/AAB Builds
 
-**Backend Development**
+**APIs & Integration:** REST APIs, Postman, Swagger/OpenAPI, JSON, CRUD, API Testing, Debugging, Validation, Webhooks
 
-Spring Boot · Spring MVC · Node.js · Express.js · FastAPI · Fastify · Thymeleaf
+**Databases:** MongoDB, MySQL, PostgreSQL, SQLite, Firebase Firestore, Firebase Realtime Database, Redis, SQL & NoSQL
 
-**Databases**
+**Cloud & Deployment:** Render, Firebase, Vercel, Netlify, Railway, Heroku, AWS, Production Deployment, Domain & DNS Configuration, SSL/HTTPS
 
-PostgreSQL · MySQL · MongoDB · Redis · H2
+**DevOps & Infrastructure:** Docker, Docker Compose, Git, GitHub, Linux, CI/CD, GitHub Actions, Jenkins, Nginx, SSH, Terminal
 
-**Cloud & DevOps**
-
-Docker · GitHub Actions · AWS · Azure · GCP · Kafka · NGINX · Git
-
-**Systems & Networking**
-
-Linux · POSIX Sockets · TCP/IP · UDP · HTTP · SMTP · DNS
-
-**IoT & Hardware**
-
-ESP32 · MQTT · RFID/NFC · OpenCV · Sensors · Barcode/QR
+**Tools:** VS Code, Android Studio, IntelliJ IDEA, PyCharm, Jira, Confluence, Figma, npm, Yarn, MongoDB Compass, MySQL Workbench, LaTeX
 
 ---
 
