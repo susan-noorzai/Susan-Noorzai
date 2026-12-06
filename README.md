@@ -77,6 +77,7 @@ A collection of systems programming projects exploring network communication and
 
 - [Healthcare Database Analysis](https://github.com/susan-noorzai/HealthCare-Database-Analysis) — Relational database design, SQL queries, and healthcare data analysis using MySQL.
 - [Cybersecurity Portfolio](https://github.com/susan-noorzai/Cyber-Security-Portfolio) — Hands-on projects covering Linux security, cryptography, network monitoring, and system integrity.
+- [IU Student Helper](https://github.com/susan-noorzai/IU-Student-Helper-Website) — A student-focused web application providing easy access to IU campus resources, including tutoring, campus navigation, student jobs, and upcoming events.
 
 ---
 
