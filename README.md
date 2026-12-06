@@ -38,7 +38,7 @@ PostgreSQL · MySQL · MongoDB · SQLite · Firebase · Redis
 
 **Cloud & DevOps**
 
-AWS · Docker · Docker Compose · GitHub Actions · Jenkins · Linux 
+AWS · Docker · Docker Compose · GitHub Actions · Linux 
 
 **Development Tools & APIs**
 
