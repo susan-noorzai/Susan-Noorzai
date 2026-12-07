@@ -27,7 +27,7 @@ Passionate about developing reliable, scalable, and user-friendly software. Inte
 ---
 
 ## Featured Projects
-*Click each project link to view screenshots and details in its README file.*
+*Please click each project link to view screenshots and details in its README file.*
 
 ### 1. Room Reservation Application
 **Java | Spring Boot | Thymeleaf | H2 | Maven**
