@@ -40,7 +40,23 @@ A web application for managing room availability and reservation workflows.
 
 [View Repository](https://github.com/susan-noorzai/Room-Reservation-Application)
 
-### 2. Note & Reminder Application
+
+### 2. FlavorFind – Restaurant Discovery & Food Itinerary Planner
+**Python | Flask | PostgreSQL | SQL | HTML | CSS | Bootstrap**
+
+A full-stack web application that helps travelers and food enthusiasts discover top-rated local restaurants and create personalized food itineraries.
+
+- Developed restaurant discovery functionality with filtering by city, state, and cuisine.
+- Designed and implemented a normalized PostgreSQL database with Users, Restaurants, Itineraries, Reviews, and Photos tables.
+- Built CRUD operations for managing user accounts, restaurants, and personalized dining itineraries.
+- Integrated the Yelp Open Dataset to populate restaurant and review information.
+- Developed custom SQL queries to calculate average restaurant ratings, retrieve top-rated restaurants, and analyze reviews.
+- Deployed the application and PostgreSQL database using Render.
+
+**[View Repository](ADD_YOUR_FLAVORFIND_GITHUB_LINK)** | **[Live Demo](https://flavorfind.onrender.com)**
+
+
+### 3. Note & Reminder Application
 **Java | Spring Boot | Spring MVC | Maven**
 
 A web application for organizing personal notes and reminders.
@@ -51,7 +67,7 @@ A web application for organizing personal notes and reminders.
 
 [View Repository](https://github.com/susan-noorzai/Note-And-Reminder-Application)
 
-### 3. SmartReceiptApp
+### 4. SmartReceiptApp
 **Swift | UIKit | iOS SDK | Xcode**
 
 A native iOS application concept for organizing and managing receipt information.
@@ -62,7 +78,7 @@ A native iOS application concept for organizing and managing receipt information
 
 [View Repository](https://github.com/susan-noorzai/Smart-Reciept-Application)
 
-### 4. Network Protocols in C
+### 5. Network Protocols in C
 **C | POSIX Sockets | TCP/IP | UDP | HTTP | SMTP | DNS**
 
 A collection of systems programming projects exploring network communication and protocol implementation.
