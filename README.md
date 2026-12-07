@@ -53,7 +53,7 @@ A full-stack web application that helps travelers and food enthusiasts discover 
 - Developed custom SQL queries to calculate average restaurant ratings, retrieve top-rated restaurants, and analyze reviews.
 - Deployed the application and PostgreSQL database using Render.
 
-**[View Repository](https://github.com/susan-noorzai/Flavorfind.git))** | **[Live Demo](https://flavorfind.onrender.com)**
+**[View Repository](https://github.com/susan-noorzai/Flavorfind.git)** | **[Live Demo](https://flavorfind.onrender.com)**
 
 
 ### 3. Note & Reminder Application
